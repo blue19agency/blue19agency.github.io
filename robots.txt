@@ -4,4 +4,4 @@ Disallow:
 
 
 
-Sitemap: https://adoneagency.github.io/sitemap.xml
+Sitemap: https://blue19agency.github.io/sitemap.xml
